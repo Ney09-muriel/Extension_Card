@@ -1,0 +1,12 @@
+.section-title {
+  background-color: #131820;
+  border-left: 1px solid #242d3e;
+  border-right: 1px solid #242d3e;
+  padding: 20px 24px 16px;
+}
+
+.section-title h1 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #e8edf5;
+}
